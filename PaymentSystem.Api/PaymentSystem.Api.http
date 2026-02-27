@@ -1,6 +1,27 @@
 @PaymentSystem.Api_HostAddress = http://localhost:5154
 
-GET {{PaymentSystem.Api_HostAddress}}/weatherforecast/
+###
+# AuthController - Get Token
+POST {{PaymentSystem.Api_HostAddress}}/auth/token
+Content-Type: application/json
 Accept: application/json
+ReferenceId: 8b6e8c2a-7e2a-4c3a-9b1a-2f8e8c2a7e2c
+
+{
+  "ApiKey": "valid_api_key"
+}
+
+###
+# PaymentsController - Create Payment (requires Bearer token)
+POST {{PaymentSystem.Api_HostAddress}}/payments
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzIyMzQ1NTIsImlhdCI6MTc3MjIwNDU1MiwibmJmIjoxNzcyMjA0NTUyfQ.iOq_xG3jgsrxLomFLwoAVsmzUVixvbSQtkcFAKaBzgU
+ReferenceId: 8b6e8c2a-7e2a-4c3a-9b1a-2f8e8c2a7e2a
+
+{
+  "amount": 100.00,
+  "currency": 1
+}
 
 ###
