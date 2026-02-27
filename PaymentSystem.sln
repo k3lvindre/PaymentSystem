@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentSystem.Core", "Payme
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentSystem.Application", "PaymentSystem.Application\PaymentSystem.Application.csproj", "{F65B77F0-45E7-4FAE-9141-E47C0A3448C9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentSystem.Infrastructure", "PaymentSystem.Infrastructure\PaymentSystem.Infrastructure.csproj", "{14869506-2121-4ECF-84B6-103C4AFB33CC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{F65B77F0-45E7-4FAE-9141-E47C0A3448C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F65B77F0-45E7-4FAE-9141-E47C0A3448C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F65B77F0-45E7-4FAE-9141-E47C0A3448C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14869506-2121-4ECF-84B6-103C4AFB33CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14869506-2121-4ECF-84B6-103C4AFB33CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14869506-2121-4ECF-84B6-103C4AFB33CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14869506-2121-4ECF-84B6-103C4AFB33CC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
